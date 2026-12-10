@@ -6,7 +6,7 @@ Hi, I'm Atharv. I'm a student and I like making things you can actually try, so 
 
 FOUNDED and President of - LHS Hack Club at Livingston High School
 
- - Part of the NVDIA Developer program
+ Part of the NVDIA Developer program
  
 - [BurMarketAnalyzer](https://github.com/BurTheBear/BurMarketAnalyzer): a crypto research dashboard with live charts, paper trading, and a bot that has to ask before every trade (React, Cloudflare Workers)
 - [VoiceVision](https://github.com/BurTheBear/voicevision): an iPhone app that tells blind and low-vision people what's ahead and warns about obstacles, all on the phone with Core ML. 1st place at the GAICOM 2025 AI Hackathon (Swift)
