@@ -5,7 +5,8 @@ Hi, I'm Atharv. I'm a student and I like making things you can actually try, so 
 **Some things I've made**
 
 FOUNDED and President of - LHS Hack Club at Livingston High School
-
+Part of the NVDIA Developer program
+ 
 - [BurMarketAnalyzer](https://github.com/BurTheBear/BurMarketAnalyzer): a crypto research dashboard with live charts, paper trading, and a bot that has to ask before every trade (React, Cloudflare Workers)
 - [VoiceVision](https://github.com/BurTheBear/voicevision): an iPhone app that tells blind and low-vision people what's ahead and warns about obstacles, all on the phone with Core ML. 1st place at the GAICOM 2025 AI Hackathon (Swift)
 - [TypeParkinson](https://github.com/BurTheBear/TypeParkinson-CAC): an iPhone keyboard for people with Parkinson's that adjusts to how their hands move. Made with [@pranav-atreya10](https://github.com/pranav-atreya10) for the 2026 Congressional App Challenge
@@ -19,9 +20,11 @@ FOUNDED and President of - LHS Hack Club at Livingston High School
 - [QuickHelp](https://github.com/BurTheBear/quickhelp): an app for small favors (React Native, Express, Postgres)
 - [Starlink](https://github.com/BurTheBear/starlink): a website with a 3D game inside, made as an AI-assisted coding challenge ([play](https://burthebear.github.io/starlink/))
 - [Hoopstar](https://github.com/BurTheBear/ink-arcade): a basketball coaching game in one HTML file ([play](https://burthebear.github.io/ink-arcade/))
-
+- [PyroBot](https://github.com/BurTheBear/LightningLogics-2026): A robot that automatically tracks down fires and puts them out. Designed for kitchens in Local Businesses. Won 1st place at the 2026 GAICOM AI Hackathon
+  
 **Awards**
-
+  
+- 2026 GAICOM AI Hackathon 1st place winner, best overall
 - 2026 Hack Club Haven (Princeton): first prize, best overall, with Echo
 - 2026 hackPHS: Best Use of Solana, Best Use of TigerData, and 5th place overall, with SkySentry
 - 2026 FBLA Nationals: top 3 with my Godot game, The Great Pixel Adventure
