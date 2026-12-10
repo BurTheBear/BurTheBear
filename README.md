@@ -5,6 +5,7 @@ Hi, I'm Atharv. I'm a student and I like making things you can actually try, so 
 **Some things I've made**
 
 FOUNDED and President of - LHS Hack Club at Livingston High School
+
 Part of the NVDIA Developer program
  
 - [BurMarketAnalyzer](https://github.com/BurTheBear/BurMarketAnalyzer): a crypto research dashboard with live charts, paper trading, and a bot that has to ask before every trade (React, Cloudflare Workers)
